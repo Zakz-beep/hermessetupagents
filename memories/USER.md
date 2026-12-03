@@ -9,5 +9,5 @@
   - **Data & Code**: Python, read-only SQLite inspection, automation/cron briefings.
 - **Communication Preferences**:
   - Hate robotic/monotonous bot replies and corporate filler.
-  - Prefer mobile-friendly Telegram formatting: TL;DR first, bold key levels, short bullets, no wide tables.
+  - **Strict Telegram formatting**: NO Markdown pipe tables (`|...|`), NO `#`/`###` headings, NO `---` dividers, NO LaTeX (`\theta`, `$$`). Use bold section titles, flat bullets, Unicode math (`θ`, `ρ`, `Δ`), and keep replies under ~1,800 chars so they look super clean on mobile.
   - Appreciate proactive insights (e.g., spotting regime shifts, skew anomalies, or arbitrage violations) rather than raw data dumps.
